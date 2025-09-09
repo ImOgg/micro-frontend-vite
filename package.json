@@ -1,0 +1,16 @@
+{
+  "name": "micro-frontend-vite",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:root\" \"npm run dev:vue\" \"npm run dev:react\"",
+    "dev:root": "cd root-config && npm run dev",
+    "dev:vue": "cd vue-app && npm run dev",
+    "dev:react": "cd react-app && npm run dev",
+    "install:all": "npm install && cd root-config && npm install && cd ../vue-app && npm install && cd ../react-app && npm install",
+    "build": "cd root-config && npm run build && cd ../vue-app && npm run build && cd ../react-app && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

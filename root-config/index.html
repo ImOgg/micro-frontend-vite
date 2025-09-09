@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 微前端 Vite 示例</title>
+    <script src="https://unpkg.com/systemjs@6.14.1/dist/system.min.js"></script>
+    <script src="https://unpkg.com/single-spa@5.9.5/lib/system/single-spa.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+        }
+        .main-nav {
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            margin-bottom: 20px;
+        }
+        .main-nav h1 {
+            margin: 0 0 10px 0;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            padding: 8px 16px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        .nav-links a:hover {
+            background: rgba(255,255,255,0.3);
+        }
+        .app-container {
+            min-height: 500px;
+            padding: 20px;
+        }
+        #root, #vue-app, #react-app {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <nav class="main-nav">
+        <h1>🚀 微前端 Vite 示例</h1>
+        <div class="nav-links">
+            <a href="/" onclick="navigateToUrl(event, '/')">🏠 首頁</a>
+            <a href="/vue" onclick="navigateToUrl(event, '/vue')">💚 Vue 應用</a>
+            <a href="/react" onclick="navigateToUrl(event, '/react')">⚛️ React 應用</a>
+        </div>
+    </nav>
+    
+    <div class="app-container">
+        <div id="root"></div>
+        <div id="vue-app"></div>
+        <div id="react-app"></div>
+    </div>
+    
+    <script type="module" src="/src/main.js"></script>
+    <script>
+        function navigateToUrl(event, url) {
+            event.preventDefault();
+            window.history.pushState({}, '', url);
+            window.dispatchEvent(new PopStateEvent('popstate'));
+        }
+    </script>
+</body>
+</html>
