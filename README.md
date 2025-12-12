@@ -2,9 +2,10 @@
 
 這是一個使用 Vite 構建的微前端示例專案，包含一個主應用和兩個子應用（Vue 和 React）。
 
-本專案靈感來源於：[使用 Vite 構建微前端專案 - 模組化新聞入口示例](https://codelove.tw/@tony/post/q4Y9Rx)
-[參考資料-前端也可以搞微服務？！前端最複雜的一種架構](https://ithelp.ithome.com.tw/users/20132666/ironman/7130)
-[參考資料-決戰！微前端架構](https://pjchender.dev/system-design-and-architecture/note-book-microfrontend-in-action/)
+本專案靈感來源於：
+- [使用 Vite 構建微前端專案 - 模組化新聞入口示例](https://codelove.tw/@tony/post/q4Y9Rx)
+- [參考資料-前端也可以搞微服務？！前端最複雜的一種架構](https://ithelp.ithome.com.tw/users/20132666/ironman/7130)
+- [參考資料-決戰！微前端架構](https://pjchender.dev/system-design-and-architecture/note-book-microfrontend-in-action/)
 
 ## 📋 專案結構
 
